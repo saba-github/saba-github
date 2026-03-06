@@ -37,7 +37,7 @@ Economic forecasting
 Humanitarian data analytics  
 Data-driven decision systems  
 
-## 📌 Current Work
+## 📌 Currently Building
 
 Building a **Food Price Intelligence System** that:
 
